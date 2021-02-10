@@ -50,4 +50,4 @@ Click on `Save Changes`
 > Replace `<Bucket ARN>` with your bucket ARN. You'll find Bucket ARN just above the `Policy`.
 * Click on Save Changes to apply these changes
 * Go to your `bucket properties`, Scroll down to the `Static Website Hosting`, and click on `Bucket website endpoint`
-### Cheers! Now you've successfully deployed your static website.
+### Cheers! Now you've successfully deployed your static website in S3 bucket.
